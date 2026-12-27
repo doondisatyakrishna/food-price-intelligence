@@ -1,18 +1,18 @@
 {
   "7d": {
-    "mae_inr": 806.77,
-    "mape_pct": 23.68,
-    "baseline_mae_inr": 845.87,
-    "improvement_pct": 4.62,
-    "test_start": "2025-12-10",
-    "test_end": "2026-07-24"
+    "mae_inr": 670.61,
+    "mape_pct": 20.49,
+    "baseline_mae_inr": 720.87,
+    "improvement_pct": 6.97,
+    "test_start": "2026-02-02",
+    "test_end": "2026-12-20"
   },
   "14d": {
-    "mae_inr": 942.19,
-    "mape_pct": 24.93,
-    "baseline_mae_inr": 909.75,
-    "improvement_pct": -3.57,
-    "test_start": "2025-11-26",
+    "mae_inr": 953.24,
+    "mape_pct": 24.86,
+    "baseline_mae_inr": 918.33,
+    "improvement_pct": -3.8,
+    "test_start": "2025-12-02",
     "test_end": "2026-07-17"
   }
 }
